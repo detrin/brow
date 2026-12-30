@@ -54,9 +54,9 @@ brow page switch -s 1 0
 Close a tab. Omit `<index>` to close the active tab.
 
 ```
-brow page close -s <id> [<index>]
+brow page close -s <id> [--index <index>]
 ```
 
 ```bash
-brow page close -s 1 1
+brow page close -s 1 --index 1
 ```

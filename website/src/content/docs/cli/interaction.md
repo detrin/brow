@@ -135,12 +135,12 @@ brow hover -s 1 "nav .dropdown"
 Scroll the page by a number of pixels.
 
 ```
-brow scroll -s <id> <pixels>
+brow scroll -s <id> --pixels <pixels>
 ```
 
 ```bash
-brow scroll -s 1 1000     # scroll down 1000px
-brow scroll -s 1 -500     # scroll up 500px
+brow scroll -s 1 --pixels 1000     # scroll down 1000px
+brow scroll -s 1 --pixels -500     # scroll up 500px
 ```
 
 !!! note "Scroll limitations"
